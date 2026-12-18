@@ -12,6 +12,11 @@ macOS / Linux: source .venv/bin/activate
 Windows (PowerShell): .venv\Scripts\Activate.ps1
 
 Windows (Command Prompt): .venv\Scripts\activate
+
+Linux : source .venv/bin/activate
+
+
+python3 -m pip install qiskit
 ```
 
 ## git setup
