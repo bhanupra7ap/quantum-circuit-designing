@@ -17,6 +17,7 @@ Linux : source .venv/bin/activate
 
 
 python3 -m pip install qiskit
+           pip install qiskit-aer "qiskit[visualization]"
 ```
 
 ## git setup
