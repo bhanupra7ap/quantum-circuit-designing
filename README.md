@@ -13,3 +13,11 @@ Windows (PowerShell): .venv\Scripts\Activate.ps1
 
 Windows (Command Prompt): .venv\Scripts\activate
 ```
+
+## git setup
+
+```bash
+git init && git add . && git commit -m "Initial commit"
+
+gh repo create --private --source=. --remote=origin --push
+```
