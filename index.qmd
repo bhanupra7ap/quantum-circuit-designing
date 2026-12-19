@@ -1,31 +1,120 @@
-# Quantum Circuit Designing {.unnumbered}
+---
+toc: false
+page-navigation: false
+title-block-style: none
+---
 
-This textbook introduces quantum circuits through hands-on examples with
-Qiskit. Work through the lessons in order, from basic quantum gates to
-algorithms and modular circuit design.
+# Quantum circuit reference {.unnumbered}
 
-The lesson pages are rendered from the Jupyter notebooks in this repository.
-Their saved outputs are shown as-is; rendering the book does not execute the
-notebook code.
+::: {.hero-banner}
+<span class="hero-eyebrow">A personal Qiskit notebook reference</span>
 
-## Lessons
+## Quantum circuit design
 
-1. [NOT gate circuit](lesson1.ipynb)
-2. [Coin flip circuit](lesson2.ipynb)
-3. [Bell state circuit](lesson3.ipynb)
-4. [Quantum phase and interference](lesson4.ipynb)
-5. [Rotation gates](lesson5.ipynb)
-6. [Multi-qubit gates and reversible logic](lesson6.ipynb)
-7. [Deutsch's algorithm](lesson7.ipynb)
-8. [Quantum teleportation](lesson8.ipynb)
-9. [Grover's search algorithm](lesson9.ipynb)
-10. [Inspecting statevectors](lesson10.ipynb)
-11. [Modular circuit design](lesson11.ipynb)
+Notes, Qiskit examples, and saved results in one place. Browse the topic index
+or sidebar to jump straight to what you need.
+:::
 
-## Run the notebooks
+## Topic index
 
-To run or edit the examples locally, install the Python dependencies and
-Jupyter:
+Each topic links to a notebook with notes, code, and saved output.
+
+:::: {.reference-grid}
+
+::: {.reference-card}
+### NOT gate
+
+The X gate flips a qubit; measurement records the result.
+
+[View notebook](lesson1.ipynb){.reference-link}
+:::
+
+::: {.reference-card}
+### Quantum coin flip
+
+Use a Hadamard gate to create a superposition and sample its outcomes.
+
+[View notebook](lesson2.ipynb){.reference-link}
+:::
+
+::: {.reference-card}
+### Entanglement
+
+Create a Bell state and inspect the correlation between two qubits.
+
+[View notebook](lesson3.ipynb){.reference-link}
+:::
+
+::: {.reference-card}
+### Phase and interference
+
+See how phase changes become visible through interference.
+
+[View notebook](lesson4.ipynb){.reference-link}
+:::
+
+::: {.reference-card}
+### Rotation gates
+
+Control qubit probabilities with RX, RY, and RZ rotations.
+
+[View notebook](lesson5.ipynb){.reference-link}
+:::
+
+::: {.reference-card}
+### Reversible logic
+
+Build a reversible AND operation with the Toffoli gate.
+
+[View notebook](lesson6.ipynb){.reference-link}
+:::
+
+::: {.reference-card}
+### Deutsch's algorithm
+
+Use phase kickback to classify a function with one oracle query.
+
+[View notebook](lesson7.ipynb){.reference-link}
+:::
+
+::: {.reference-card}
+### Quantum teleportation
+
+Transfer a quantum state using entanglement and classical communication.
+
+[View notebook](lesson8.ipynb){.reference-link}
+:::
+
+::: {.reference-card}
+### Grover's search
+
+Amplify the probability of finding a marked state.
+
+[View notebook](lesson9.ipynb){.reference-link}
+:::
+
+::: {.reference-card}
+### Inspect statevectors
+
+Inspect amplitudes and phase without measurement.
+
+[View notebook](lesson10.ipynb){.reference-link}
+:::
+
+::: {.reference-card}
+### Modular circuit design
+
+Package sub-circuits into reusable Qiskit gates.
+
+[View notebook](lesson11.ipynb){.reference-link}
+:::
+
+::::
+
+## Work with the notebooks
+
+Pages show the outputs saved in each notebook. To run or edit them locally,
+install the Python dependencies and Jupyter:
 
 ```bash
 python -m pip install -r requirements.txt jupyter
