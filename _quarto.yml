@@ -37,7 +37,7 @@ format:
     number-sections: false
     code-copy: true
     code-overflow: wrap
-    include-after-body: theme.js
+    include-after-body: theme.html
 
 execute:
   enabled: false

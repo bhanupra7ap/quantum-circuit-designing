@@ -80,6 +80,25 @@ code,
   color: #dbe5ff;
 }
 
+.cell-code,
+.cell-output {
+  color: #e6edf7;
+  background: #171f2b;
+  border-radius: 0.65rem;
+}
+
+.cell-code pre,
+.cell-output pre {
+  color: inherit;
+  background: transparent;
+  border-color: #303c4d;
+}
+
+.cell-code code,
+.cell-output code {
+  color: inherit;
+}
+
 table {
   --bs-table-bg: #111722;
   --bs-table-color: var(--qcd-ink);
