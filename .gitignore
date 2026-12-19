@@ -1,3 +1,6 @@
 .venv/
 __pycache__/
 *.pyc
+.quarto/
+.jupyter_cache/
+_site/

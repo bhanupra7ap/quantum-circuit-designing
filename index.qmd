@@ -1,0 +1,32 @@
+# Quantum Circuit Designing {.unnumbered}
+
+This textbook introduces quantum circuits through hands-on examples with
+Qiskit. Work through the lessons in order, from basic quantum gates to
+algorithms and modular circuit design.
+
+The lesson pages are rendered from the Jupyter notebooks in this repository.
+Their saved outputs are shown as-is; rendering the book does not execute the
+notebook code.
+
+## Lessons
+
+1. [NOT gate circuit](lesson1.ipynb)
+2. [Coin flip circuit](lesson2.ipynb)
+3. [Bell state circuit](lesson3.ipynb)
+4. [Quantum phase and interference](lesson4.ipynb)
+5. [Rotation gates](lesson5.ipynb)
+6. [Multi-qubit gates and reversible logic](lesson6.ipynb)
+7. [Deutsch's algorithm](lesson7.ipynb)
+8. [Quantum teleportation](lesson8.ipynb)
+9. [Grover's search algorithm](lesson9.ipynb)
+10. [Inspecting statevectors](lesson10.ipynb)
+11. [Modular circuit design](lesson11.ipynb)
+
+## Run the notebooks
+
+To run or edit the examples locally, install the Python dependencies and
+Jupyter:
+
+```bash
+python -m pip install -r requirements.txt jupyter
+```

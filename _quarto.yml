@@ -1,0 +1,28 @@
+project:
+  type: book
+  output-dir: _site
+
+book:
+  title: "Quantum Circuit Designing"
+  site-url: https://bhanupra7ap.github.io/quantum-circuit-designing/
+  chapters:
+    - index.qmd
+    - lesson1.ipynb
+    - lesson2.ipynb
+    - lesson3.ipynb
+    - lesson4.ipynb
+    - lesson5.ipynb
+    - lesson6.ipynb
+    - lesson7.ipynb
+    - lesson8.ipynb
+    - lesson9.ipynb
+    - lesson10.ipynb
+    - lesson11.ipynb
+
+format:
+  html:
+    theme: cosmo
+    toc: true
+
+execute:
+  enabled: false
